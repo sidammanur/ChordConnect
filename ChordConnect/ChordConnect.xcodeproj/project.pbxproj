@@ -1,0 +1,651 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		14D88EB02E39CA6C00780781 /* audio_processor.py in Resources */ = {isa = PBXBuildFile; fileRef = 14D88EAF2E39CA6C00780781 /* audio_processor.py */; };
+		14D88EB22E39CA7700780781 /* copy_python_script.sh in Resources */ = {isa = PBXBuildFile; fileRef = 14D88EB12E39CA7700780781 /* copy_python_script.sh */; };
+		14D88EB42E39CA7C00780781 /* demo_banjo.json in Resources */ = {isa = PBXBuildFile; fileRef = 14D88EB32E39CA7C00780781 /* demo_banjo.json */; };
+		14D88EB62E39CA8200780781 /* demo_bass.json in Resources */ = {isa = PBXBuildFile; fileRef = 14D88EB52E39CA8200780781 /* demo_bass.json */; };
+		14D88EB82E39CA8C00780781 /* demo_guitar.json in Resources */ = {isa = PBXBuildFile; fileRef = 14D88EB72E39CA8C00780781 /* demo_guitar.json */; };
+		14D88EBA2E39CA9500780781 /* demo_midi.mid in Resources */ = {isa = PBXBuildFile; fileRef = 14D88EB92E39CA9500780781 /* demo_midi.mid */; };
+		14D88EBC2E39CA9B00780781 /* demo_ukulele.json in Resources */ = {isa = PBXBuildFile; fileRef = 14D88EBB2E39CA9B00780781 /* demo_ukulele.json */; };
+		14D88EBE2E39CAA300780781 /* demo.py in Resources */ = {isa = PBXBuildFile; fileRef = 14D88EBD2E39CAA300780781 /* demo.py */; };
+		14D88EC42E39CAB600780781 /* example_usage.py in Resources */ = {isa = PBXBuildFile; fileRef = 14D88EC32E39CAB600780781 /* example_usage.py */; };
+		14D88EC62E39CAEE00780781 /* install.sh in Resources */ = {isa = PBXBuildFile; fileRef = 14D88EC52E39CAEE00780781 /* install.sh */; };
+		14D88EC82E39CAF300780781 /* IOS_SETUP_GUIDE.md in Resources */ = {isa = PBXBuildFile; fileRef = 14D88EC72E39CAF300780781 /* IOS_SETUP_GUIDE.md */; };
+		14D88ECA2E39CAF800780781 /* PIPELINE_STATUS.md in Resources */ = {isa = PBXBuildFile; fileRef = 14D88EC92E39CAF800780781 /* PIPELINE_STATUS.md */; };
+		14D88ECC2E39CAFE00780781 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 14D88ECB2E39CAFE00780781 /* README.md */; };
+		14D88ECE2E39CB0300780781 /* real_audio_processor.py in Resources */ = {isa = PBXBuildFile; fileRef = 14D88ECD2E39CB0300780781 /* real_audio_processor.py */; };
+		14D88ED02E39CB1700780781 /* requirements.txt in Resources */ = {isa = PBXBuildFile; fileRef = 14D88ECF2E39CB1700780781 /* requirements.txt */; };
+		14D88ED22E39CB1E00780781 /* setup_python_dependencies.py in Resources */ = {isa = PBXBuildFile; fileRef = 14D88ED12E39CB1E00780781 /* setup_python_dependencies.py */; };
+		14D88ED42E39CB2500780781 /* setup_real_processor.sh in Resources */ = {isa = PBXBuildFile; fileRef = 14D88ED32E39CB2500780781 /* setup_real_processor.sh */; };
+		14D88ED62E39CB2D00780781 /* simple_audio_processor.py in Resources */ = {isa = PBXBuildFile; fileRef = 14D88ED52E39CB2D00780781 /* simple_audio_processor.py */; };
+		14D88ED82E39CB3300780781 /* simple_enhanced_processor.py in Resources */ = {isa = PBXBuildFile; fileRef = 14D88ED72E39CB3300780781 /* simple_enhanced_processor.py */; };
+		14D88EDA2E39CB3900780781 /* test_audio_processor.py in Resources */ = {isa = PBXBuildFile; fileRef = 14D88ED92E39CB3900780781 /* test_audio_processor.py */; };
+		14D88EDC2E39CB4000780781 /* test_ios_integration.py in Resources */ = {isa = PBXBuildFile; fileRef = 14D88EDB2E39CB4000780781 /* test_ios_integration.py */; };
+		14D88EDE2E39CB4400780781 /* test_sample.mid in Resources */ = {isa = PBXBuildFile; fileRef = 14D88EDD2E39CB4400780781 /* test_sample.mid */; };
+		14D88EE02E39CB4900780781 /* USAGE_GUIDE.md in Resources */ = {isa = PBXBuildFile; fileRef = 14D88EDF2E39CB4900780781 /* USAGE_GUIDE.md */; };
+		14D88EE22E39CB5A00780781 /* enhanced_audio_processor.py in Resources */ = {isa = PBXBuildFile; fileRef = 14D88EE12E39CB5A00780781 /* enhanced_audio_processor.py */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		14A1BB962E3325C000971B7F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 14A1BB802E3325BE00971B7F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 14A1BB872E3325BE00971B7F;
+			remoteInfo = ChordConnect;
+		};
+		14A1BBA02E3325C000971B7F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 14A1BB802E3325BE00971B7F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 14A1BB872E3325BE00971B7F;
+			remoteInfo = ChordConnect;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		14A1BB882E3325BE00971B7F /* ChordConnect.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; name = ChordConnect.app; path = "/Users/agsiddharth/ChordConnect/build/Debug-iphoneos/ChordConnect.app"; sourceTree = "<absolute>"; };
+		14A1BB952E3325C000971B7F /* ChordConnectTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = ChordConnectTests.xctest; path = "/Users/agsiddharth/ChordConnect/build/Debug-iphoneos/ChordConnect.app/PlugIns/ChordConnectTests.xctest"; sourceTree = "<absolute>"; };
+		14A1BB9F2E3325C000971B7F /* ChordConnectUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = ChordConnectUITests.xctest; path = "/Users/agsiddharth/ChordConnect/build/Debug-iphoneos/ChordConnectUITests-Runner.app/PlugIns/ChordConnectUITests.xctest"; sourceTree = "<absolute>"; };
+		14D88EAF2E39CA6C00780781 /* audio_processor.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = audio_processor.py; sourceTree = "<group>"; };
+		14D88EB12E39CA7700780781 /* copy_python_script.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = copy_python_script.sh; sourceTree = "<group>"; };
+		14D88EB32E39CA7C00780781 /* demo_banjo.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = demo_banjo.json; sourceTree = "<group>"; };
+		14D88EB52E39CA8200780781 /* demo_bass.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = demo_bass.json; sourceTree = "<group>"; };
+		14D88EB72E39CA8C00780781 /* demo_guitar.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = demo_guitar.json; sourceTree = "<group>"; };
+		14D88EB92E39CA9500780781 /* demo_midi.mid */ = {isa = PBXFileReference; lastKnownFileType = audio.midi; path = demo_midi.mid; sourceTree = "<group>"; };
+		14D88EBB2E39CA9B00780781 /* demo_ukulele.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = demo_ukulele.json; sourceTree = "<group>"; };
+		14D88EBD2E39CAA300780781 /* demo.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = demo.py; sourceTree = "<group>"; };
+		14D88EC32E39CAB600780781 /* example_usage.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = example_usage.py; sourceTree = "<group>"; };
+		14D88EC52E39CAEE00780781 /* install.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = install.sh; sourceTree = "<group>"; };
+		14D88EC72E39CAF300780781 /* IOS_SETUP_GUIDE.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = IOS_SETUP_GUIDE.md; sourceTree = "<group>"; };
+		14D88EC92E39CAF800780781 /* PIPELINE_STATUS.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = PIPELINE_STATUS.md; sourceTree = "<group>"; };
+		14D88ECB2E39CAFE00780781 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		14D88ECD2E39CB0300780781 /* real_audio_processor.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = real_audio_processor.py; sourceTree = "<group>"; };
+		14D88ECF2E39CB1700780781 /* requirements.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = requirements.txt; sourceTree = "<group>"; };
+		14D88ED12E39CB1E00780781 /* setup_python_dependencies.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = setup_python_dependencies.py; sourceTree = "<group>"; };
+		14D88ED32E39CB2500780781 /* setup_real_processor.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = setup_real_processor.sh; sourceTree = "<group>"; };
+		14D88ED52E39CB2D00780781 /* simple_audio_processor.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = simple_audio_processor.py; sourceTree = "<group>"; };
+		14D88ED72E39CB3300780781 /* simple_enhanced_processor.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = simple_enhanced_processor.py; sourceTree = "<group>"; };
+		14D88ED92E39CB3900780781 /* test_audio_processor.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = test_audio_processor.py; sourceTree = "<group>"; };
+		14D88EDB2E39CB4000780781 /* test_ios_integration.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = test_ios_integration.py; sourceTree = "<group>"; };
+		14D88EDD2E39CB4400780781 /* test_sample.mid */ = {isa = PBXFileReference; lastKnownFileType = audio.midi; path = test_sample.mid; sourceTree = "<group>"; };
+		14D88EDF2E39CB4900780781 /* USAGE_GUIDE.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = USAGE_GUIDE.md; sourceTree = "<group>"; };
+		14D88EE12E39CB5A00780781 /* enhanced_audio_processor.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = enhanced_audio_processor.py; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		14A1BB8A2E3325BE00971B7F /* ChordConnect */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ChordConnect;
+			sourceTree = "<group>";
+		};
+		14A1BB982E3325C000971B7F /* ChordConnectTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ChordConnectTests;
+			sourceTree = "<group>";
+		};
+		14A1BBA22E3325C000971B7F /* ChordConnectUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ChordConnectUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		14A1BB852E3325BE00971B7F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		14A1BB922E3325C000971B7F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		14A1BB9C2E3325C000971B7F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		14A1BB7F2E3325BE00971B7F = {
+			isa = PBXGroup;
+			children = (
+				14A1BB8A2E3325BE00971B7F /* ChordConnect */,
+				14A1BB982E3325C000971B7F /* ChordConnectTests */,
+				14A1BBA22E3325C000971B7F /* ChordConnectUITests */,
+				14D88EAF2E39CA6C00780781 /* audio_processor.py */,
+				14D88EB12E39CA7700780781 /* copy_python_script.sh */,
+				14D88EB32E39CA7C00780781 /* demo_banjo.json */,
+				14D88EB52E39CA8200780781 /* demo_bass.json */,
+				14D88EB72E39CA8C00780781 /* demo_guitar.json */,
+				14D88EB92E39CA9500780781 /* demo_midi.mid */,
+				14D88EBB2E39CA9B00780781 /* demo_ukulele.json */,
+				14D88EBD2E39CAA300780781 /* demo.py */,
+				14D88EE12E39CB5A00780781 /* enhanced_audio_processor.py */,
+				14D88EC32E39CAB600780781 /* example_usage.py */,
+				14D88EC52E39CAEE00780781 /* install.sh */,
+				14D88EC72E39CAF300780781 /* IOS_SETUP_GUIDE.md */,
+				14D88EC92E39CAF800780781 /* PIPELINE_STATUS.md */,
+				14D88ECB2E39CAFE00780781 /* README.md */,
+				14D88ECD2E39CB0300780781 /* real_audio_processor.py */,
+				14D88ECF2E39CB1700780781 /* requirements.txt */,
+				14D88ED12E39CB1E00780781 /* setup_python_dependencies.py */,
+				14D88ED32E39CB2500780781 /* setup_real_processor.sh */,
+				14D88ED52E39CB2D00780781 /* simple_audio_processor.py */,
+				14D88ED72E39CB3300780781 /* simple_enhanced_processor.py */,
+				14D88ED92E39CB3900780781 /* test_audio_processor.py */,
+				14D88EDB2E39CB4000780781 /* test_ios_integration.py */,
+				14D88EDD2E39CB4400780781 /* test_sample.mid */,
+				14D88EDF2E39CB4900780781 /* USAGE_GUIDE.md */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		14A1BB872E3325BE00971B7F /* ChordConnect */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 14A1BBA92E3325C000971B7F /* Build configuration list for PBXNativeTarget "ChordConnect" */;
+			buildPhases = (
+				14A1BB842E3325BE00971B7F /* Sources */,
+				14A1BB852E3325BE00971B7F /* Frameworks */,
+				14A1BB862E3325BE00971B7F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				14A1BB8A2E3325BE00971B7F /* ChordConnect */,
+			);
+			name = ChordConnect;
+			packageProductDependencies = (
+			);
+			productName = ChordConnect;
+			productReference = 14A1BB882E3325BE00971B7F /* ChordConnect.app */;
+			productType = "com.apple.product-type.application";
+		};
+		14A1BB942E3325C000971B7F /* ChordConnectTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 14A1BBAC2E3325C000971B7F /* Build configuration list for PBXNativeTarget "ChordConnectTests" */;
+			buildPhases = (
+				14A1BB912E3325C000971B7F /* Sources */,
+				14A1BB922E3325C000971B7F /* Frameworks */,
+				14A1BB932E3325C000971B7F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				14A1BB972E3325C000971B7F /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				14A1BB982E3325C000971B7F /* ChordConnectTests */,
+			);
+			name = ChordConnectTests;
+			packageProductDependencies = (
+			);
+			productName = ChordConnectTests;
+			productReference = 14A1BB952E3325C000971B7F /* ChordConnectTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		14A1BB9E2E3325C000971B7F /* ChordConnectUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 14A1BBAF2E3325C000971B7F /* Build configuration list for PBXNativeTarget "ChordConnectUITests" */;
+			buildPhases = (
+				14A1BB9B2E3325C000971B7F /* Sources */,
+				14A1BB9C2E3325C000971B7F /* Frameworks */,
+				14A1BB9D2E3325C000971B7F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				14A1BBA12E3325C000971B7F /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				14A1BBA22E3325C000971B7F /* ChordConnectUITests */,
+			);
+			name = ChordConnectUITests;
+			packageProductDependencies = (
+			);
+			productName = ChordConnectUITests;
+			productReference = 14A1BB9F2E3325C000971B7F /* ChordConnectUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		14A1BB802E3325BE00971B7F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					14A1BB872E3325BE00971B7F = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					14A1BB942E3325C000971B7F = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 14A1BB872E3325BE00971B7F;
+					};
+					14A1BB9E2E3325C000971B7F = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 14A1BB872E3325BE00971B7F;
+					};
+				};
+			};
+			buildConfigurationList = 14A1BB832E3325BE00971B7F /* Build configuration list for PBXProject "ChordConnect" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 14A1BB7F2E3325BE00971B7F;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 14A1BB7F2E3325BE00971B7F;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				14A1BB872E3325BE00971B7F /* ChordConnect */,
+				14A1BB942E3325C000971B7F /* ChordConnectTests */,
+				14A1BB9E2E3325C000971B7F /* ChordConnectUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		14A1BB862E3325BE00971B7F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				14D88EB22E39CA7700780781 /* copy_python_script.sh in Resources */,
+				14D88ED82E39CB3300780781 /* simple_enhanced_processor.py in Resources */,
+				14D88EDA2E39CB3900780781 /* test_audio_processor.py in Resources */,
+				14D88EB42E39CA7C00780781 /* demo_banjo.json in Resources */,
+				14D88ED02E39CB1700780781 /* requirements.txt in Resources */,
+				14D88EB82E39CA8C00780781 /* demo_guitar.json in Resources */,
+				14D88EC42E39CAB600780781 /* example_usage.py in Resources */,
+				14D88EDE2E39CB4400780781 /* test_sample.mid in Resources */,
+				14D88EBE2E39CAA300780781 /* demo.py in Resources */,
+				14D88EC82E39CAF300780781 /* IOS_SETUP_GUIDE.md in Resources */,
+				14D88EB02E39CA6C00780781 /* audio_processor.py in Resources */,
+				14D88ED62E39CB2D00780781 /* simple_audio_processor.py in Resources */,
+				14D88EBC2E39CA9B00780781 /* demo_ukulele.json in Resources */,
+				14D88EC62E39CAEE00780781 /* install.sh in Resources */,
+				14D88EB62E39CA8200780781 /* demo_bass.json in Resources */,
+				14D88EE02E39CB4900780781 /* USAGE_GUIDE.md in Resources */,
+				14D88EE22E39CB5A00780781 /* enhanced_audio_processor.py in Resources */,
+				14D88ECC2E39CAFE00780781 /* README.md in Resources */,
+				14D88ED22E39CB1E00780781 /* setup_python_dependencies.py in Resources */,
+				14D88EDC2E39CB4000780781 /* test_ios_integration.py in Resources */,
+				14D88ECE2E39CB0300780781 /* real_audio_processor.py in Resources */,
+				14D88ED42E39CB2500780781 /* setup_real_processor.sh in Resources */,
+				14D88EBA2E39CA9500780781 /* demo_midi.mid in Resources */,
+				14D88ECA2E39CAF800780781 /* PIPELINE_STATUS.md in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		14A1BB932E3325C000971B7F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		14A1BB9D2E3325C000971B7F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		14A1BB842E3325BE00971B7F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		14A1BB912E3325C000971B7F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		14A1BB9B2E3325C000971B7F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		14A1BB972E3325C000971B7F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 14A1BB872E3325BE00971B7F /* ChordConnect */;
+			targetProxy = 14A1BB962E3325C000971B7F /* PBXContainerItemProxy */;
+		};
+		14A1BBA12E3325C000971B7F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 14A1BB872E3325BE00971B7F /* ChordConnect */;
+			targetProxy = 14A1BBA02E3325C000971B7F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		14A1BBA72E3325C000971B7F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 2NL9VQZ26W;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		14A1BBA82E3325C000971B7F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 2NL9VQZ26W;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		14A1BBAA2E3325C000971B7F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2NL9VQZ26W;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.ChordConnect;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		14A1BBAB2E3325C000971B7F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2NL9VQZ26W;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.ChordConnect;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		14A1BBAD2E3325C000971B7F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2NL9VQZ26W;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.ChordConnectTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ChordConnect.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ChordConnect";
+			};
+			name = Debug;
+		};
+		14A1BBAE2E3325C000971B7F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2NL9VQZ26W;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.ChordConnectTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ChordConnect.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ChordConnect";
+			};
+			name = Release;
+		};
+		14A1BBB02E3325C000971B7F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2NL9VQZ26W;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.ChordConnectUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ChordConnect;
+			};
+			name = Debug;
+		};
+		14A1BBB12E3325C000971B7F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2NL9VQZ26W;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.ChordConnectUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ChordConnect;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		14A1BB832E3325BE00971B7F /* Build configuration list for PBXProject "ChordConnect" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				14A1BBA72E3325C000971B7F /* Debug */,
+				14A1BBA82E3325C000971B7F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		14A1BBA92E3325C000971B7F /* Build configuration list for PBXNativeTarget "ChordConnect" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				14A1BBAA2E3325C000971B7F /* Debug */,
+				14A1BBAB2E3325C000971B7F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		14A1BBAC2E3325C000971B7F /* Build configuration list for PBXNativeTarget "ChordConnectTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				14A1BBAD2E3325C000971B7F /* Debug */,
+				14A1BBAE2E3325C000971B7F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		14A1BBAF2E3325C000971B7F /* Build configuration list for PBXNativeTarget "ChordConnectUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				14A1BBB02E3325C000971B7F /* Debug */,
+				14A1BBB12E3325C000971B7F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 14A1BB802E3325BE00971B7F /* Project object */;
+}

@@ -1,0 +1,94 @@
+{
+  "notes": [
+    {
+      "string": 3,
+      "fret": 10,
+      "start_time": 0.0,
+      "duration": 0.5,
+      "velocity": 100,
+      "note": "C",
+      "octave": 4,
+      "technique": "normal"
+    },
+    {
+      "string": 1,
+      "fret": 10,
+      "start_time": 0.5,
+      "duration": 0.5,
+      "velocity": 100,
+      "note": "D",
+      "octave": 4,
+      "technique": "normal"
+    },
+    {
+      "string": 4,
+      "fret": 9,
+      "start_time": 1.0,
+      "duration": 0.5,
+      "velocity": 100,
+      "note": "E",
+      "octave": 4,
+      "technique": "normal"
+    },
+    {
+      "string": 4,
+      "fret": 10,
+      "start_time": 1.5,
+      "duration": 0.5,
+      "velocity": 100,
+      "note": "F",
+      "octave": 4,
+      "technique": "normal"
+    },
+    {
+      "string": 4,
+      "fret": 12,
+      "start_time": 2.0,
+      "duration": 0.5,
+      "velocity": 100,
+      "note": "G",
+      "octave": 4,
+      "technique": "normal"
+    },
+    {
+      "string": 2,
+      "fret": 12,
+      "start_time": 2.5,
+      "duration": 0.5,
+      "velocity": 100,
+      "note": "A",
+      "octave": 4,
+      "technique": "normal"
+    },
+    {
+      "string": 1,
+      "fret": 0,
+      "start_time": 3.0,
+      "duration": 0.5,
+      "velocity": 100,
+      "note": "B",
+      "octave": 4,
+      "technique": "normal"
+    },
+    {
+      "string": 1,
+      "fret": 0,
+      "start_time": 3.5,
+      "duration": 1.0,
+      "velocity": 100,
+      "note": "C",
+      "octave": 5,
+      "technique": "normal"
+    }
+  ],
+  "instrument": "bass",
+  "tuning": [
+    "E",
+    "A",
+    "D",
+    "G"
+  ],
+  "total_duration": 4.5,
+  "tempo": 120.0,
+  "time_signature": "4/4"
+}
